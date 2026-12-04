@@ -34,7 +34,7 @@ jobs:
     - name: 'Build Xalan jar'
       run: |
         cd xalan
-        mvn --no-transfer-progress -clean package
+        mvn --no-transfer-progress clean package
     - name: 'Build Serializer jar'
       run: |
         cd serializer
